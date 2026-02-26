@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Directory</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #f8fafc;
+            --text-color: #1e293b;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .table-container {
+            width: 100%;
+            max-width: 1100px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        thead {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        th, td {
+            padding: 16px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.05em;
+        }
+
+        tbody tr:hover {
+            background-color: #f1f5f9;
+            transition: 0.3s;
+        }
+
+        .profile-pic {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--border-color);
+        }
+
+        .btn-link {
+            text-decoration: none;
+            color: white;
+            background: #0077b5;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        .btn-link:hover {
+            background: #005a87;
+        }
+    </style>
+</head>
+<body>
+
+<div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Photo</th>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Responsibility</th>
+                <th>LinkedIn</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td><img src="https://media.licdn.com/dms/image/v2/D4D03AQFtssJ0iH2YaA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1689327502295?e=1773878400&v=beta&t=7tSbHxO2OJNwuFMMoxuBdgOBll4jZWk4BfVLsgE9cGU" alt="Jigar" class="profile-pic"></td>
+                <td><strong>Jigar Rabadiya</strong></td>
+                <td>Founder & CEO</td>
+                <td>Vision and company direction, Operations and business management</td>
+                <td><a href="https://www.linkedin.com/in/jigar-rabadiya/" class="btn-link" target="_blank">View Profile</a></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td><img src="https://media.licdn.com/dms/image/v2/D4D03AQH8t7r9nzCtFg/profile-displayphoto-crop_800_800/B4DZyZGgBwHIAI-/0/1772095148648?e=1773878400&v=beta&t=U5BzueF6eg4d3aisAcy4FD9gtCLmguu-Gcq-N0mQL6Y" alt="Nilay" class="profile-pic"></td>
+                <td><strong>Nilay Rabadiya</strong></td>
+                <td>Co-Founder</td>
+                <td>Design director, Assists management and planning</td>
+                <td><a href="https://www.linkedin.com/in/nilay-rabadiya-b4051618b/" class="btn-link" target="_blank">View Profile</a></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td><img src="https://media.licdn.com/dms/image/v2/D4D03AQGIg9tpJ9mZwA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1701958835741?e=1773878400&v=beta&t=eK9HOLt28rQDtHIar7tznp5VuApzacab4uM1W_Vd3G0" alt="Hetvi" class="profile-pic"></td>
+                <td><strong>Hetvi Gujrati</strong></td>
+                <td>UI Designer</td>
+                <td>Designs user interface screens</td>
+                <td><a href="https://www.linkedin.com/in/hetvi-gujarati-400802245/" class="btn-link" target="_blank">View Profile</a></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td><img src="https://media.licdn.com/dms/image/v2/D5635AQFFigiN_wVkbg/profile-framedphoto-shrink_800_800/B56ZxXnvo1LIAg-/0/1770996562701?e=1772708400&v=beta&t=En0QsNDIYdseGiyf9IUElwHWj3mniaxXKDB_XMMWe40" alt="Nensi" class="profile-pic"></td>
+                <td><strong>Nensi Kathiriya</strong></td>
+                <td>Business Development Executive</td>
+                <td>Finds clients and business growth</td>
+                <td><a href="https://www.linkedin.com/in/nensi-kathiriya-3b2ba2304/" class="btn-link" target="_blank">View Profile</a></td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td><img src="https://media.licdn.com/dms/image/v2/D4D03AQE39w_YblnIQQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731759799505?e=1773878400&v=beta&t=5aagSMp1a8UwXGs4yiVsFZbP9_XPtTASamrAjDK4DdM" alt="Aryan" class="profile-pic"></td>
+                <td><strong>Aryan Senjaliya</strong></td>
+                <td>Web Designer</td>
+                <td>Designs website layout and pages</td>
+                <td><a href="https://www.linkedin.com/in/aryan-senjaliya-014ba42a8/" class="btn-link" target="_blank">View Profile</a></td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td><img src="https://media.licdn.com/dms/image/v2/D4D03AQFMXdD24GhiNw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1688013987663?e=1773878400&v=beta&t=BlcV8FLjAEM9YT3C65iW76TlczvAkFzzXcKb8ytN0Ec" alt="Vasant" class="profile-pic"></td>
+                <td><strong>Vasant Rabadiya</strong></td>
+                <td>UI/UX Designer</td>
+                <td>Designs user-friendly and effective interfaces</td>
+                <td><a href="https://www.linkedin.com/in/vasant-rabadiya-827717281/" class="btn-link" target="_blank">View Profile</a></td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td><img src="https://media.licdn.com/dms/image/v2/D4D03AQHB__5F8Z1gvQ/profile-displayphoto-shrink_800_800/B4DZkpXP3dJQAg-/0/1757335586906?e=1773878400&v=beta&t=ZsTkaUcEQpKU_Y1xrQj5j2vlOUkn4HlOByoV_2fnUG8" alt="Mansika" class="profile-pic"></td>
+                <td><strong>Mansika Rakholiya</strong></td>
+                <td>Business Development Executive</td>
+                <td>Finds clients and business growth</td>
+                <td><a href="https://www.linkedin.com/in/mansika-rakholiya-810564281/" class="btn-link" target="_blank">View Profile</a></td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td><img src="https://media.licdn.com/dms/image/v2/D4D03AQH-T04qE-73ww/profile-displayphoto-scale_200_200/B4DZhhjMqJHYAY-/0/1753983274384?e=1773878400&v=beta&t=e37h77_6F6M4SyzJxSXuJNPHCJ9_0cZJOHcWOhQshjU" alt="Divyesh" class="profile-pic"></td>
+                <td><strong>Divyesh Babariya</strong></td>
+                <td>UI/UX Designer</td>
+                <td>Designs user-friendly and effective interfaces</td>
+                <td><a href="https://www.linkedin.com/in/divyesh-babariya/" class="btn-link" target="_blank">View Profile</a></td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td><img src="https://media.licdn.com/dms/image/v2/D4D03AQEzQPVol3m0dQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1705429299436?e=1773878400&v=beta&t=da5w1hoRw-qAFrBQqQ5fMAYswlCuCScPSLv4OJ-1UTo" alt="Yash" class="profile-pic"></td>
+                <td><strong>Yash Panshuriya</strong></td>
+                <td>UI Designer</td>
+                <td>Designs user interface screens</td>
+                <td><a href="https://www.linkedin.com/in/yash-panshuriya-bb0a43266/" class="btn-link" target="_blank">View Profile</a></td>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td><img src="https://media.licdn.com/dms/image/v2/D4D03AQGbvJw6Hb-Oxg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1679313836902?e=1773878400&v=beta&t=HSNxajZxw2NwetTIPWiP4_28xx17z3V4vZ_9DxxkTVM" alt="Denish" class="profile-pic"></td>
+                <td><strong>Vachhani Denish</strong></td>
+                <td>UI/UX Designer</td>
+                <td>Designs user-friendly and effective interfaces</td>
+                <td><a href="https://www.linkedin.com/in/vachhani-denish-81248524b/" class="btn-link" target="_blank">View Profile</a></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
